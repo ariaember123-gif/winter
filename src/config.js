@@ -6,5 +6,5 @@ export const CONFIG = {
   xUrl: "https://x.com/",              // your X community / account
   // Path to your kitten image in /public (transparent PNG recommended).
   // Leave null to use the built-in placeholder kitten with live eye-tracking.
-  kittenSrc: null,                     // e.g. "/kitten.png"
+  kittenSrc: "/kitten.png"
 };
